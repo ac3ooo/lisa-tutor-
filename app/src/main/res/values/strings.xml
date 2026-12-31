@@ -1,0 +1,213 @@
+<resources>
+    <string name="app_name">Lisa Tutor</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">Tutor</string>
+    <string name="nav_wordbook">Wordbook</string>
+    <string name="nav_feedback">Feedback</string>
+    <string name="nav_settings">Languages</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_new_session">New chat</string>
+    <string name="chat_input_placeholder">Type in Hindi, Marathi, English, or target language…</string>
+    <string name="chat_send">Send message</string>
+    <string name="chat_welcome_title">Namaste! Ready to speak?</string>
+    <string name="chat_welcome_subtitle">Write in Hindi, Marathi, English, or Hinglish. Every reply includes script, pronunciation, word-by-word breakdown, 3 natural responses, and a daily tip.</string>
+    <string name="chat_welcome_starters">Quick starters</string>
+    <string name="chat_loading_label">Crafting your reply &amp; word breakdown…</string>
+    <string name="chat_retry">Retry</string>
+    <string name="chat_copy">Copy text</string>
+    <string name="chat_copied">Copied to clipboard</string>
+    <string name="chat_listen">Listen pronunciation</string>
+    <string name="chat_listen_slow">Slow speed</string>
+    <string name="chat_meaning_label">Meaning</string>
+    <string name="chat_reading_label">Reading</string>
+    <string name="chat_breakdown_title">Word breakdown</string>
+    <string name="chat_breakdown_hint">Tap any word for grammar &amp; usage</string>
+    <string name="chat_daily_tip_title">Daily tip</string>
+    <string name="chat_save_tip">Save tip</string>
+    <string name="chat_tip_saved">Tip saved</string>
+    <string name="chat_next_replies_title">Try saying next</string>
+    <string name="chat_reply_polite">Polite</string>
+    <string name="chat_reply_casual">Casual</string>
+    <string name="chat_reply_reaction">Short</string>
+    <string name="chat_politeness_casual">Casual</string>
+    <string name="chat_politeness_polite">Polite</string>
+    <string name="chat_politeness_formal">Formal</string>
+    <string name="chat_when_to_use">When to use</string>
+    <string name="chat_edit_reply">Edit before sending</string>
+    <string name="chat_word_sheet_close">Close</string>
+    <string name="chat_save_word">Save word</string>
+    <string name="chat_word_saved">Saved</string>
+    <string name="chat_usage_note_title">Usage &amp; nuance</string>
+    <string name="chat_target_pill_cd">Change target language</string>
+    <string name="chat_error_title">Could not reach tutor</string>
+
+    <!-- Wordbook Screen -->
+    <string name="wordbook_title">Wordbook</string>
+    <string name="wordbook_tab_words">Words</string>
+    <string name="wordbook_tab_tips">Tips</string>
+    <string name="wordbook_search_hint">Search words, romanized, or meanings…</string>
+    <string name="wordbook_filter_all">All</string>
+    <string name="wordbook_empty_words_title">Your wordbook is empty</string>
+    <string name="wordbook_empty_words_body">Tap any word chip in a tutor reply to inspect its meaning and save it here for flashcard practice.</string>
+    <string name="wordbook_empty_tips_title">No saved tips yet</string>
+    <string name="wordbook_empty_tips_body">Bookmark pronunciation, grammar, or politeness tips from your chats to review them anytime.</string>
+    <string name="wordbook_practice_btn">Practice</string>
+    <string name="wordbook_delete_cd">Remove item</string>
+    <string name="flashcard_title">Flashcard Practice</string>
+    <string name="flashcard_tap_reveal">Tap card to reveal meaning</string>
+    <string name="flashcard_tap_hide">Tap card to hide meaning</string>
+    <string name="flashcard_prev">Previous</string>
+    <string name="flashcard_next">Next</string>
+    <string name="flashcard_done">Done</string>
+
+    <!-- Settings / Languages Screen -->
+    <string name="settings_title">Languages &amp; Preferences</string>
+    <string name="settings_target_section">Target language to practice</string>
+    <string name="settings_custom_language_label">Or practice any custom language</string>
+    <string name="settings_custom_language_hint">e.g., Tamil, Portuguese, Russian, Thai…</string>
+    <string name="settings_apply">Apply</string>
+    <string name="settings_level_section">Current level</string>
+    <string name="settings_explain_section">Explanation language</string>
+    <string name="settings_display_section">Reading aids</string>
+    <string name="settings_show_reading">Show phonetic / simplified reading</string>
+    <string name="settings_show_romanized">Show Latin transliteration (romaji)</string>
+    <string name="settings_show_breakdown">Expand word breakdown by default</string>
+    <string name="settings_history_section">Recent conversations</string>
+    <string name="settings_no_history">No past conversations yet</string>
+    <string name="settings_delete_session_cd">Delete conversation</string>
+    <string name="settings_resume_hint">Tap to continue</string>
+    <string name="settings_active_badge">Active</string>
+    <string name="settings_language_changed">Switched to %1$s</string>
+
+    <!-- Demo Switcher & Paste JSON -->
+    <string name="demo_switcher_label">Samples</string>
+    <string name="demo_switcher_title">Try a demo turn</string>
+    <string name="demo_switcher_cd">Load a preloaded demo conversation turn</string>
+    <string name="paste_json_cd">Paste JSON</string>
+    <string name="paste_json_title">Paste Tutor JSON</string>
+    <string name="paste_json_subtitle">Validate &amp; render JSON matching Tutor Schema v2.1</string>
+    <string name="paste_json_fill_sample">Fill sample</string>
+    <string name="paste_json_clear">Clear</string>
+    <string name="paste_json_placeholder">{ "schema_version": "2.1", "target_language": "Japanese", ... }</string>
+    <string name="paste_json_render">Validate &amp; Render</string>
+    <string name="paste_json_imported">JSON turn added to chat</string>
+
+    <!-- Daily Activity Log -->
+    <string name="wordbook_tab_log">Daily Log</string>
+    <string name="activity_log_recent_chats">Recent turns</string>
+    <string name="activity_log_inspected_words">Inspected words</string>
+    <string name="activity_log_clear_inspected">Clear</string>
+    <string name="activity_log_empty_title">No activity logged yet</string>
+    <string name="activity_log_empty_body">Chat turns and every word you tap to inspect will automatically appear here for offline review.</string>
+
+    <!-- Playback Speed & Shadowing -->
+    <string name="speed_slow_label">0.75x</string>
+    <string name="speed_normal_label">1.0x</string>
+    <string name="speed_toggle_cd">Toggle TTS playback speed</string>
+    <string name="shadow_record">Record</string>
+    <string name="shadow_stop">Stop</string>
+    <string name="shadow_play">My take</string>
+    <string name="shadow_delete_cd">Delete recording</string>
+    <string name="shadow_recording_hint">Recording… tap Stop</string>
+
+    <!-- Pitch Accent -->
+    <string name="pitch_accent_title">Pitch / stress contour</string>
+    <string name="pitch_accent_high">H</string>
+    <string name="pitch_accent_low">L</string>
+
+    <!-- SRS Review Deck -->
+    <string name="srs_save_button">Save to SRS</string>
+    <string name="srs_saved_bucket">SRS · %1$s</string>
+    <string name="srs_review_deck_btn">Review Deck</string>
+    <string name="srs_review_title">SRS Review Deck</string>
+    <string name="srs_grade_again">Again</string>
+    <string name="srs_grade_good">Good</string>
+    <string name="srs_grade_easy">Easy</string>
+    <string name="srs_due_label">%1$d due</string>
+    <string name="srs_all_caught_up">All caught up for today!</string>
+
+    <!-- 40-Day Sprint -->
+    <string name="sprint_day_badge">Day %1$d/40</string>
+    <string name="sprint_title">40-Day Sprint</string>
+    <string name="sprint_advance_btn">Advance Day</string>
+    <string name="sprint_reset_btn">Reset</string>
+
+    <!-- Offline Packs & Reading Toggles -->
+    <string name="offline_packs_btn">Packs</string>
+    <string name="offline_packs_title">Offline Packs</string>
+    <string name="offline_packs_subtitle">Realistic zero-internet practice turns</string>
+    <string name="toggle_kana_label">Kana</string>
+    <string name="toggle_rom_label">Rom</string>
+
+    <!-- Backup Export / Import -->
+    <string name="settings_backup_section">Offline backup</string>
+    <string name="settings_backup_desc">Download all chats, SRS words, sprint progress, and settings as a .json file or restore from a backup.</string>
+    <string name="settings_export_backup">Export Backup</string>
+    <string name="settings_import_backup">Import Backup</string>
+
+    <!-- Dynamic Theme Studio -->
+    <string name="theme_studio_title">Theme Studio</string>
+    <string name="theme_studio_subtitle">3D HUD presets, prompt generator &amp; token JSON</string>
+    <string name="theme_studio_cd">Open Theme Studio</string>
+    <string name="theme_studio_presets">Built-in presets</string>
+    <string name="theme_studio_generate_title">Type to generate theme</string>
+    <string name="theme_studio_generate_hint">e.g., sunset anime lab, minimalist mecha slate</string>
+    <string name="theme_studio_generate_btn">Generate</string>
+    <string name="theme_studio_import_title">Import theme JSON / URL</string>
+    <string name="theme_studio_url_hint">https://example.com/theme-tokens.json</string>
+    <string name="theme_studio_fetch_btn">Fetch URL</string>
+    <string name="theme_studio_json_hint">Paste theme-tokens.v1 JSON object…</string>
+    <string name="theme_studio_apply_json">Apply JSON</string>
+    <string name="theme_studio_fill_example">Fill example</string>
+    <string name="theme_studio_reset_btn">Reset default</string>
+    <string name="theme_studio_settings_section">Appearance &amp; Theme Studio</string>
+    <string name="theme_studio_open_btn">Customize</string>
+
+    <!-- Correction & Coaching -->
+    <string name="coaching_title">Correction &amp; Coaching</string>
+    <string name="coaching_grammar_rule">Grammar rule</string>
+    <string name="coaching_vocab_upgrade">Vocab upgrade</string>
+    <string name="coaching_prevent_tip">Habit to remember</string>
+    <string name="coaching_better_listen_cd">Listen to better phrasing</string>
+    <string name="coaching_save_mistake_srs">Save Mistake to SRS</string>
+    <string name="coaching_mistake_saved">Saved to SRS</string>
+
+    <!-- Suggestions, Complaints & About -->
+    <string name="feedback_title">Feedback &amp; About</string>
+    <string name="feedback_tab_log">Suggestions &amp; Complaints</string>
+    <string name="feedback_tab_about">About</string>
+    <string name="feedback_form_title">Submit feedback</string>
+    <string name="feedback_first_name">First name</string>
+    <string name="feedback_last_name">Surname</string>
+    <string name="feedback_city">City</string>
+    <string name="feedback_contact">Contact (optional)</string>
+    <string name="feedback_language">Target / problem language</string>
+    <string name="feedback_date">Date</string>
+    <string name="feedback_year">Year</string>
+    <string name="feedback_message">Detailed message</string>
+    <string name="feedback_submit">Submit Entry</string>
+    <string name="feedback_empty_title">No entries yet</string>
+    <string name="feedback_empty_body">Submit a suggestion or complaint above. Entries are saved locally and can be marked Resolved or Pending anytime.</string>
+    <string name="feedback_mark_resolved">Resolved</string>
+    <string name="feedback_mark_pending">Pending</string>
+    <string name="feedback_import_json">Import JSON</string>
+    <string name="feedback_import_json_title">Import Feedback JSON</string>
+    <string name="feedback_import_json_hint">Paste a suggestion or complaint JSON object…</string>
+    <string name="feedback_import_json_submit">Add Entry</string>
+    <string name="about_headline">About Lisa Tutor</string>
+    <string name="about_creator_label">Created by Nirdesh Manwar</string>
+    <string name="about_story">I am Nirdesh Manwar, and I created Lisa Tutor to make language learning simpler and more accessible. I noticed that much of high-quality language education sits behind paywalls that not everyone can afford. I built this app so people—myself included—can learn languages freely and communicate without friction while traveling or connecting across countries.</string>
+    <string name="about_mission_tag">Free · Accessible · Multilingual</string>
+
+    <!-- Hybrid Online / Offline Runtime -->
+    <string name="network_online">Online</string>
+    <string name="network_offline">Offline</string>
+    <string name="network_queued_count">%1$d queued</string>
+    <string name="network_online_info">Online: live AI replies, phrasebooks, SRS, feedback log, and backups active.</string>
+    <string name="network_offline_info">Offline mode: local phrasebooks, SRS, feedback log, backups, and Paste JSON work seamlessly. New messages queue automatically.</string>
+    <string name="queue_title">Queued for live tutor</string>
+    <string name="queue_retry_all">Send now</string>
+    <string name="queue_clear">Clear</string>
+</resources>

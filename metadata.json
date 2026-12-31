@@ -1,0 +1,6 @@
+{
+  "name": "Lisa Tutor",
+  "description": "Multilingual AI language tutor and conversational partner by Nirdesh Manwar for Hindi, Marathi, English, and Hinglish learners with word-by-word breakdowns, coaching corrections, pitch-accent contours, and daily tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
